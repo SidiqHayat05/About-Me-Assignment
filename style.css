@@ -1,6 +1,6 @@
 /* 0️⃣ Page background with wallpaper */
 body {
-    background-image: url('wallpaper.jpg');  /* my wallpaper file */
+    background-image: url('wallpaper.JPG');  /* my wallpaper file */
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
