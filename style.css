@@ -1,0 +1,81 @@
+/* 0️⃣ Page background with wallpaper */
+body {
+    background-image: url('wallpaper.jpg');  /* my wallpaper file */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #ffffff;  /* changes all text to white */
+}
+
+/* 1️⃣ Universal text styling for font, size, line height, max width, margin, alignment */
+body, h1, h2, h3, p, ul, li, a {
+    font-family: Arial, sans-serif;  /* font */
+    font-size: 16px;                 /* font size */
+    line-height: 1.6;                /* spacing between lines */
+    max-width: 800px;                /* limit width for readability */
+    margin: 10px auto;               /* center content horizontally */
+    text-align: justify;             /* align text on both sides */
+}
+
+/* 2️⃣ Headings centered */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* 3️⃣ Image styling */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 50%;
+    width: 150px;
+}
+
+/* 4️⃣ Normal vertical lists */
+ul {
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+/* 4️⃣ About Me list styling */
+ul.about-me li {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+/* 5️⃣ Links */
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 6️⃣ Social links side by side */
+ul.links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+/* 7️⃣ Key Skills - 3 bullets per row, centered */
+ul.key-skills {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+    gap: 10px 40px;
+    padding-left: 0;
+    list-style-position: inside;
+}
+
+ul.key-skills li {
+    list-style-type: disc;
+    text-align: justify;
+    margin-bottom: 10px;
+}
